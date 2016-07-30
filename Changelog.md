@@ -9,6 +9,9 @@
 * Added help function to print out available utilities
 * Added support for empty user inputs. They were originally treated as a function which cannot be run.
 
+### Wiki
+* Created and updated pages for the exp_pool, rumor, and roll utilities.
+
 ## 7.29.16
 
 ### Utility: Exp_pool
